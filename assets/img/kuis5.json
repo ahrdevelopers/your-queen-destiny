@@ -1,0 +1,60 @@
+{"frames": [
+
+{
+	"filename": "kuis5/btn_0",
+	"frame": {"x":752,"y":83,"w":166,"h":167},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":166,"h":167},
+	"sourceSize": {"w":166,"h":167}
+},
+{
+	"filename": "kuis5/btn_1",
+	"frame": {"x":920,"y":83,"w":166,"h":167},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":166,"h":167},
+	"sourceSize": {"w":166,"h":167}
+},
+{
+	"filename": "kuis5/kotor",
+	"frame": {"x":2,"y":2,"w":383,"h":203},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":383,"h":203},
+	"sourceSize": {"w":383,"h":203}
+},
+{
+	"filename": "kuis5/lap",
+	"frame": {"x":1088,"y":83,"w":97,"h":126},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":97,"h":126},
+	"sourceSize": {"w":97,"h":126}
+},
+{
+	"filename": "kuis5/tas",
+	"frame": {"x":387,"y":2,"w":363,"h":199},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":363,"h":199},
+	"sourceSize": {"w":363,"h":199}
+},
+{
+	"filename": "kuis5/text",
+	"frame": {"x":752,"y":2,"w":435,"h":79},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":3,"w":435,"h":79},
+	"sourceSize": {"w":435,"h":83}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "kuis5.png",
+	"format": "RGBA8888",
+	"size": {"w":1189,"h":252},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:db2668ed9b5f1931a786e4edfa230b29:6747eb5e18621db1b2db36c65fc28bdd:9505d987c95da1af195380217a5f00ab$"
+}
+}

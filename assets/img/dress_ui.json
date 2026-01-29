@@ -1,0 +1,172 @@
+{"frames": [
+
+{
+	"filename": "dress_ui/body",
+	"frame": {"x":2,"y":2,"w":445,"h":839},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":445,"h":839},
+	"sourceSize": {"w":445,"h":839}
+},
+{
+	"filename": "dress_ui/btn_close",
+	"frame": {"x":661,"y":748,"w":92,"h":91},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":92,"h":91},
+	"sourceSize": {"w":92,"h":91}
+},
+{
+	"filename": "dress_ui/btn_credits",
+	"frame": {"x":1152,"y":743,"w":98,"h":97},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":98,"h":97},
+	"sourceSize": {"w":98,"h":97}
+},
+{
+	"filename": "dress_ui/btn_more",
+	"frame": {"x":1303,"y":592,"w":131,"h":130},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":131,"h":130},
+	"sourceSize": {"w":131,"h":130}
+},
+{
+	"filename": "dress_ui/btn_nav_left",
+	"frame": {"x":1385,"y":2,"w":83,"h":82},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":83,"h":82},
+	"sourceSize": {"w":83,"h":82}
+},
+{
+	"filename": "dress_ui/btn_nav_right",
+	"frame": {"x":1385,"y":86,"w":83,"h":82},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":83,"h":82},
+	"sourceSize": {"w":83,"h":82}
+},
+{
+	"filename": "dress_ui/btn_ok",
+	"frame": {"x":755,"y":748,"w":89,"h":88},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":89,"h":88},
+	"sourceSize": {"w":89,"h":88}
+},
+{
+	"filename": "dress_ui/btn_play",
+	"frame": {"x":1252,"y":743,"w":98,"h":97},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":98,"h":97},
+	"sourceSize": {"w":98,"h":97}
+},
+{
+	"filename": "dress_ui/btn_reset",
+	"frame": {"x":1352,"y":724,"w":86,"h":85},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":86,"h":85},
+	"sourceSize": {"w":86,"h":85}
+},
+{
+	"filename": "dress_ui/main_0",
+	"frame": {"x":1106,"y":290,"w":149,"h":149},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":149,"h":149},
+	"sourceSize": {"w":149,"h":149}
+},
+{
+	"filename": "dress_ui/main_1",
+	"frame": {"x":1106,"y":441,"w":149,"h":149},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":149,"h":149},
+	"sourceSize": {"w":149,"h":149}
+},
+{
+	"filename": "dress_ui/main_2",
+	"frame": {"x":1257,"y":290,"w":149,"h":149},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":149,"h":149},
+	"sourceSize": {"w":149,"h":149}
+},
+{
+	"filename": "dress_ui/main_3",
+	"frame": {"x":1257,"y":441,"w":149,"h":149},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":149,"h":149},
+	"sourceSize": {"w":149,"h":149}
+},
+{
+	"filename": "dress_ui/main_4",
+	"frame": {"x":850,"y":654,"w":149,"h":149},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":149,"h":149},
+	"sourceSize": {"w":149,"h":149}
+},
+{
+	"filename": "dress_ui/main_5",
+	"frame": {"x":1001,"y":654,"w":149,"h":149},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":149,"h":149},
+	"sourceSize": {"w":149,"h":149}
+},
+{
+	"filename": "dress_ui/main_6",
+	"frame": {"x":1152,"y":592,"w":149,"h":149},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":149,"h":149},
+	"sourceSize": {"w":149,"h":149}
+},
+{
+	"filename": "dress_ui/pnl",
+	"frame": {"x":449,"y":2,"w":399,"h":744},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":399,"h":744},
+	"sourceSize": {"w":399,"h":744}
+},
+{
+	"filename": "dress_ui/pnl_finish",
+	"frame": {"x":850,"y":290,"w":254,"h":362},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":254,"h":362},
+	"sourceSize": {"w":254,"h":362}
+},
+{
+	"filename": "dress_ui/pnl_text",
+	"frame": {"x":850,"y":2,"w":533,"h":286},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":533,"h":286},
+	"sourceSize": {"w":533,"h":286}
+},
+{
+	"filename": "dress_ui/txt_perfect",
+	"frame": {"x":449,"y":748,"w":210,"h":63},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":210,"h":63},
+	"sourceSize": {"w":210,"h":63}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "dress_ui.png",
+	"format": "RGBA8888",
+	"size": {"w":1470,"h":843},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:643bb18ce92cdc7d2a7d3380ce9c4280:8f687bd9d70fd84c08adacf382095eda:959cbeb16b7bdbed54ad62088be6f675$"
+}
+}

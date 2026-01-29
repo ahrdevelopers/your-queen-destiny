@@ -1,0 +1,68 @@
+{"frames": [
+
+{
+	"filename": "slempang/0",
+	"frame": {"x":2,"y":2,"w":242,"h":328},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":242,"h":328},
+	"sourceSize": {"w":242,"h":328}
+},
+{
+	"filename": "slempang/1",
+	"frame": {"x":246,"y":2,"w":242,"h":328},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":242,"h":328},
+	"sourceSize": {"w":242,"h":328}
+},
+{
+	"filename": "slempang/2",
+	"frame": {"x":490,"y":2,"w":242,"h":328},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":242,"h":328},
+	"sourceSize": {"w":242,"h":328}
+},
+{
+	"filename": "slempang/3",
+	"frame": {"x":734,"y":2,"w":242,"h":328},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":242,"h":328},
+	"sourceSize": {"w":242,"h":328}
+},
+{
+	"filename": "slempang/4",
+	"frame": {"x":978,"y":2,"w":242,"h":328},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":242,"h":328},
+	"sourceSize": {"w":242,"h":328}
+},
+{
+	"filename": "slempang/5",
+	"frame": {"x":1222,"y":2,"w":242,"h":328},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":242,"h":328},
+	"sourceSize": {"w":242,"h":328}
+},
+{
+	"filename": "slempang/6",
+	"frame": {"x":1466,"y":2,"w":242,"h":328},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":242,"h":328},
+	"sourceSize": {"w":242,"h":328}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "slempang.png",
+	"format": "RGBA8888",
+	"size": {"w":1710,"h":332},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:f6597eedb5a37589b625adf62d2565a9:1506d1923f29dffd465eefec67bfd564:3dcb93424154f82ccac0ef89cc6849b8$"
+}
+}

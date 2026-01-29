@@ -1,0 +1,52 @@
+{"frames": [
+
+{
+	"filename": "kuis_congrats/btn_ok",
+	"frame": {"x":385,"y":290,"w":89,"h":88},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":89,"h":88},
+	"sourceSize": {"w":89,"h":88}
+},
+{
+	"filename": "kuis_congrats/lemari_0",
+	"frame": {"x":537,"y":2,"w":386,"h":518},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":386,"h":518},
+	"sourceSize": {"w":386,"h":518}
+},
+{
+	"filename": "kuis_congrats/lemari_1",
+	"frame": {"x":2,"y":290,"w":381,"h":472},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":381,"h":472},
+	"sourceSize": {"w":381,"h":472}
+},
+{
+	"filename": "kuis_congrats/pnl",
+	"frame": {"x":2,"y":2,"w":533,"h":286},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":533,"h":286},
+	"sourceSize": {"w":533,"h":286}
+},
+{
+	"filename": "kuis_congrats/text",
+	"frame": {"x":385,"y":522,"w":470,"h":152},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":4,"w":470,"h":152},
+	"sourceSize": {"w":473,"h":171}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "kuis_congrats.png",
+	"format": "RGBA8888",
+	"size": {"w":925,"h":764},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:101a6c588494c8bbd4cd0b3db5c2a29d:addb3f85626072754915f1ac4438bc7e:e9a04e65c78ab18321b7d6ab452cbee8$"
+}
+}

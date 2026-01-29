@@ -1,0 +1,60 @@
+{"frames": [
+
+{
+	"filename": "kuis1/asu_1",
+	"frame": {"x":2,"y":137,"w":182,"h":279},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":182,"h":279},
+	"sourceSize": {"w":182,"h":279}
+},
+{
+	"filename": "kuis1/asu_2",
+	"frame": {"x":2,"y":418,"w":182,"h":279},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":182,"h":279},
+	"sourceSize": {"w":182,"h":279}
+},
+{
+	"filename": "kuis1/btn_0",
+	"frame": {"x":2,"y":699,"w":166,"h":167},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":166,"h":167},
+	"sourceSize": {"w":166,"h":167}
+},
+{
+	"filename": "kuis1/btn_1",
+	"frame": {"x":2,"y":868,"w":166,"h":167},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":166,"h":167},
+	"sourceSize": {"w":166,"h":167}
+},
+{
+	"filename": "kuis1/text",
+	"frame": {"x":2,"y":2,"w":234,"h":133},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":234,"h":133},
+	"sourceSize": {"w":235,"h":136}
+},
+{
+	"filename": "kuis1/tulang",
+	"frame": {"x":2,"y":1037,"w":107,"h":71},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":107,"h":71},
+	"sourceSize": {"w":107,"h":71}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "kuis1.png",
+	"format": "RGBA8888",
+	"size": {"w":238,"h":1110},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:00b831ae732cf7b4ebe7dd07eb2312a9:fb542b2858ba26949be9f866325d2120:0493c1b445b34a3bc837ca2727258e88$"
+}
+}

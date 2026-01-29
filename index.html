@@ -1,0 +1,90 @@
+<!-- 1763977920037 -->
+<!DOCTYPE HTML>
+<html>
+<head>
+    <script src="./patch/_cloner-v3-36.js"></script>
+<script src="./patch/_cloner-monitor-v1-9.js?/gamemonetize=tyronegames/your-queen-destiny/"></script>
+<script src="./patch/gamemonetize/_cloner.js"></script>
+
+
+	<title></title>
+	
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="chrome=1, IE=edge">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="HandheldFriendly" content="true" />
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-status-bar-style" content="black">
+	<meta name="format-detection" content="telephone=no">
+	<meta name="HandheldFriendly" content="true" />
+	<meta name="robots" content="noindex,nofollow" />
+	<meta name="apple-mobile-web-app-capable" content="yes" />
+	<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+	<meta name="apple-mobile-web-app-title" content="Phaser App">
+	<meta name="viewport" id="vpr" content="initial-scale=1.0, maximum-scale=1.01, minimum-scale=1.0, width=device-width, minimal-ui" />
+	<link rel="stylesheet" href="css/stylesheet.css" type="text/css" charset="utf-8" />
+
+	<script src="config.js"></script>
+	<script src="lang.js"></script>
+    <script src="src/core/init.js"></script>
+	<script src="src/data/data.js"></script>
+	<script src="src/calc.js"></script>
+
+    <script src="src/core/platform.js"></script>
+    <script src="src/core/scm.js"></script>
+	<script src="src/core/phaser.min.js"></script>
+	<script src="src/core/utils.js"></script>
+	<script src="src/core/dataku.js"></script>
+	<script src="src/core/asset.js"></script>
+	<script src="src/core/ardents.js"></script>
+
+	<script src="src/components/basestate.js"></script>
+	<script src="src/components/csound.js"></script>
+	
+	<script src="src/game/main.js"></script>
+	<script src="src/game/cpreloader.js"></script>
+
+	<script src="src/game/cmainmenu.js"></script>
+	<script src="src/game/ckuis.js"></script>
+	<script src="src/game/cdress.js"></script>
+
+	<script type = "text/javascript" >
+		window.SDK_OPTIONS = {
+		   gameId: "ulk13r0ey45ofsq6hsavzpzv3sk1pk0k", // Fill the game_id
+		   onEvent: function (a) {
+			  switch (a.name) {
+				 case "SDK_GAME_PAUSE":
+					// pause game logic / mute audio
+					//_A.pauseHandler();
+					break;
+				 case "SDK_GAME_START":
+					// advertisement done, resume game logic and unmute audio
+					//_A.unpauseHandler();
+					break;
+				 case "SDK_READY":
+					// when sdk is ready
+					break;
+				 case "SDK_ERROR":
+					// when sdk get error
+					break;
+			  }
+		   }
+		};
+		(function (a, b, c) {
+			var d = a.getElementsByTagName(b)[0];
+			a.getElementById(c) || (a = a.createElement(b), a.id = c, 
+			a.src = "https://api.gamemonetize.com/sdk.js", d.parentNode.insertBefore(a, d))
+		})(document, "script", "gamemonetize-sdk"); 
+	 </script>
+</head>
+
+<body style= "margin: 0px; padding: 0px; overflow: hidden;">
+	<div id="main-game">
+		<div id="loader-text">Please Wait...</div>
+		<div id="game">
+			
+		</div>
+	</div>
+	<div id="orientation"></div>
+</body>
+</html>

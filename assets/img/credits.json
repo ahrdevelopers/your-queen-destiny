@@ -1,0 +1,28 @@
+{"frames": [
+
+{
+	"filename": "credits/btn",
+	"frame": {"x":619,"y":2,"w":179,"h":179},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":179,"h":179},
+	"sourceSize": {"w":179,"h":179}
+},
+{
+	"filename": "credits/pnl",
+	"frame": {"x":2,"y":2,"w":615,"h":597},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":615,"h":597},
+	"sourceSize": {"w":615,"h":597}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "credits.png",
+	"format": "RGBA8888",
+	"size": {"w":800,"h":601},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:ca6ecef9e4dd71e2bdf0175518233f00:54685c5c2e466d3da4ca584d3d262218:73fdba5c5abb42dbce25875bf3f75d70$"
+}
+}

@@ -1,0 +1,76 @@
+{"frames": [
+
+{
+	"filename": "tamp_bottom/b_0",
+	"frame": {"x":2,"y":2,"w":518,"h":519},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":518,"h":519},
+	"sourceSize": {"w":518,"h":519}
+},
+{
+	"filename": "tamp_bottom/b_1",
+	"frame": {"x":522,"y":2,"w":518,"h":519},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":518,"h":519},
+	"sourceSize": {"w":518,"h":519}
+},
+{
+	"filename": "tamp_bottom/b_2",
+	"frame": {"x":1042,"y":2,"w":518,"h":519},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":518,"h":519},
+	"sourceSize": {"w":518,"h":519}
+},
+{
+	"filename": "tamp_bottom/b_3",
+	"frame": {"x":2,"y":523,"w":518,"h":519},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":518,"h":519},
+	"sourceSize": {"w":518,"h":519}
+},
+{
+	"filename": "tamp_bottom/g_0",
+	"frame": {"x":2,"y":1044,"w":518,"h":519},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":518,"h":519},
+	"sourceSize": {"w":518,"h":519}
+},
+{
+	"filename": "tamp_bottom/g_1",
+	"frame": {"x":522,"y":523,"w":518,"h":519},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":518,"h":519},
+	"sourceSize": {"w":518,"h":519}
+},
+{
+	"filename": "tamp_bottom/g_2",
+	"frame": {"x":522,"y":1044,"w":518,"h":519},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":518,"h":519},
+	"sourceSize": {"w":518,"h":519}
+},
+{
+	"filename": "tamp_bottom/g_3",
+	"frame": {"x":1042,"y":523,"w":518,"h":519},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":518,"h":519},
+	"sourceSize": {"w":518,"h":519}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "tamp_bottom.png",
+	"format": "RGBA8888",
+	"size": {"w":1562,"h":1565},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:16a615bfe4dc87a224cf27895e19107f:7f5b76418ac1e80cd255f8f7497d1013:fea31c4a7dc81eaa3377f6ea0341e6e8$"
+}
+}

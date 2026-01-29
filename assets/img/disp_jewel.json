@@ -1,0 +1,76 @@
+{"frames": [
+
+{
+	"filename": "disp_jewel/b_0",
+	"frame": {"x":2,"y":2,"w":75,"h":170},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":75,"h":170},
+	"sourceSize": {"w":75,"h":170}
+},
+{
+	"filename": "disp_jewel/b_1",
+	"frame": {"x":551,"y":114,"w":135,"h":136},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":135,"h":136},
+	"sourceSize": {"w":135,"h":136}
+},
+{
+	"filename": "disp_jewel/b_2",
+	"frame": {"x":551,"y":2,"w":271,"h":110},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":271,"h":110},
+	"sourceSize": {"w":271,"h":110}
+},
+{
+	"filename": "disp_jewel/b_3",
+	"frame": {"x":136,"y":154,"w":289,"h":81},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":289,"h":81},
+	"sourceSize": {"w":289,"h":81}
+},
+{
+	"filename": "disp_jewel/g_0",
+	"frame": {"x":688,"y":114,"w":125,"h":65},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":125,"h":65},
+	"sourceSize": {"w":125,"h":65}
+},
+{
+	"filename": "disp_jewel/g_1",
+	"frame": {"x":2,"y":174,"w":132,"h":70},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":132,"h":70},
+	"sourceSize": {"w":132,"h":70}
+},
+{
+	"filename": "disp_jewel/g_2",
+	"frame": {"x":79,"y":2,"w":234,"h":150},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":234,"h":150},
+	"sourceSize": {"w":234,"h":150}
+},
+{
+	"filename": "disp_jewel/g_3",
+	"frame": {"x":315,"y":2,"w":234,"h":144},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":234,"h":144},
+	"sourceSize": {"w":234,"h":144}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "disp_jewel.png",
+	"format": "RGBA8888",
+	"size": {"w":824,"h":252},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:5c5c12281ae78f978dd2000e6b324e79:a5896644ea9bb6c98c151a9662fa28ba:8020af52ef0626661e6757cca14cab56$"
+}
+}

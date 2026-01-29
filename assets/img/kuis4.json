@@ -1,0 +1,60 @@
+{"frames": [
+
+{
+	"filename": "kuis4/btn_0",
+	"frame": {"x":141,"y":245,"w":166,"h":167},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":166,"h":167},
+	"sourceSize": {"w":166,"h":167}
+},
+{
+	"filename": "kuis4/btn_1",
+	"frame": {"x":309,"y":245,"w":166,"h":167},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":166,"h":167},
+	"sourceSize": {"w":166,"h":167}
+},
+{
+	"filename": "kuis4/bunga_1",
+	"frame": {"x":141,"y":112,"w":282,"h":131},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":282,"h":131},
+	"sourceSize": {"w":282,"h":131}
+},
+{
+	"filename": "kuis4/bunga_2",
+	"frame": {"x":2,"y":2,"w":137,"h":306},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":137,"h":306},
+	"sourceSize": {"w":137,"h":306}
+},
+{
+	"filename": "kuis4/sekop",
+	"frame": {"x":2,"y":310,"w":125,"h":96},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":125,"h":96},
+	"sourceSize": {"w":125,"h":96}
+},
+{
+	"filename": "kuis4/text",
+	"frame": {"x":141,"y":2,"w":360,"h":108},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":360,"h":108},
+	"sourceSize": {"w":361,"h":110}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "kuis4.png",
+	"format": "RGBA8888",
+	"size": {"w":503,"h":414},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:07f379951bbaceca2e9b94176249aebf:0ee5153b785118509ac92f29e976d995:e01bb00fd2410dc07186d06cc5b8a597$"
+}
+}

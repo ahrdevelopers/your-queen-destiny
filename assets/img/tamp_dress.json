@@ -1,0 +1,76 @@
+{"frames": [
+
+{
+	"filename": "tamp_dress/b_0",
+	"frame": {"x":2,"y":2,"w":506,"h":722},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":506,"h":722},
+	"sourceSize": {"w":506,"h":722}
+},
+{
+	"filename": "tamp_dress/b_1",
+	"frame": {"x":2,"y":726,"w":506,"h":722},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":506,"h":722},
+	"sourceSize": {"w":506,"h":722}
+},
+{
+	"filename": "tamp_dress/b_2",
+	"frame": {"x":510,"y":2,"w":506,"h":722},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":506,"h":722},
+	"sourceSize": {"w":506,"h":722}
+},
+{
+	"filename": "tamp_dress/b_3",
+	"frame": {"x":510,"y":726,"w":506,"h":722},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":506,"h":722},
+	"sourceSize": {"w":506,"h":722}
+},
+{
+	"filename": "tamp_dress/g_0",
+	"frame": {"x":1018,"y":2,"w":506,"h":722},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":506,"h":722},
+	"sourceSize": {"w":506,"h":722}
+},
+{
+	"filename": "tamp_dress/g_1",
+	"frame": {"x":1018,"y":726,"w":506,"h":722},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":506,"h":722},
+	"sourceSize": {"w":506,"h":722}
+},
+{
+	"filename": "tamp_dress/g_2",
+	"frame": {"x":1526,"y":2,"w":506,"h":722},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":506,"h":722},
+	"sourceSize": {"w":506,"h":722}
+},
+{
+	"filename": "tamp_dress/g_3",
+	"frame": {"x":1526,"y":726,"w":506,"h":722},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":506,"h":722},
+	"sourceSize": {"w":506,"h":722}
+}],
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "tamp_dress.png",
+	"format": "RGBA8888",
+	"size": {"w":2034,"h":1450},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:6b2a8248c9f7ddbd27ab4a10c60968ef:f4616f6beea51c2d49768e7aeaed2c66:c36b8ff644ea23eb5e7a72051ba2d1f8$"
+}
+}
